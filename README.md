@@ -32,6 +32,16 @@ Information about installing the product, check the [wiki page](https://github.c
 
 And don't forget to read the whole [Wiki](https://github.com/the-djmaze/snappymail/wiki).
 
+## Note
+
+This is a fork of @the-djmaze 's SnappyMail, containing all his commits after the last release v2.8.32 from Oct 9, 2024. While the upstream repository has been inactive since mid-2025, this fork also includes a few selected pull requests. It does not include any new features.
+
+**Please note**: This is not a replacement or new variant of SnappyMail! Its sole purpose is to make it accessible to users who do not have the tools or knowledge to build their own release.
+
+I do not plan to maintain this fork regularly, if at all.
+
+If you wish to contribute, please do so in the upstream repository: the-djmaze/snappymail.
+
 ## License
 
 **SnappyMail** is released under
